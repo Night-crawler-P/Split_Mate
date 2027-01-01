@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SplitMate | Team Portfolio</title>
+</head>
+<body>
+
+  <header>
+    <h1>SplitMate</h1>
+    <p>A web-based shared expense splitting and settlement system</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a> |
+    <a href="#about">About</a> |
+    <a href="#education">Education</a> |
+    <a href="#skills">Skills</a> |
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+    <section id="home">
+      <h2>Home</h2>
+      <img src="profile.jpg" alt="Profile photo" width="150" height="150">
+      <p><b>SplitMate</b> helps <strong>hostel mates and trip groups</strong> share costs.
+         It is <i>simple</i>, <em>clear</em> and <mark>fair</mark>.</p>
+      <p>Example: &#8377;900 &divide; 3 = &#8377;300 each.</p>
+      <p>We drink H<sub>2</sub>O on our 1<sup>st</sup> Goa Trip &amp; split the bill.</p>
+      <p>&copy; &reg; &trade; &lt;SplitMate&gt;</p>
+      <h3>Module pages</h3>
+      <ul>
+        <li><a href="accounts/signup.html">Sign up</a></li>
+        <li><a href="accounts/login.html">Log in</a></li>
+        <li><a href="accounts/profile.html">Profile</a></li>
+        <li><a href="groups/list.html">Group list</a></li>
+        <li><a href="groups/create.html">Create group</a></li>
+        <li><a href="groups/members.html">Members</a></li>
+        <li><a href="expenses/add.html">Add expense</a></li>
+        <li><a href="expenses/history.html">Expense history</a></li>
+        <li><a href="settle/balances.html">Balances</a></li>
+        <li><a href="settle/settle-up.html">Settle up</a></li>
+        <li><a href="settle/summary.html">Summary</a></li>
+      </ul>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <article>
+        <h3>How it works</h3>
+        <ol>
+          <li>Sign up and log in</li>
+          <li>Create a group</li>
+          <li>Add expenses</li>
+          <li>Settle up</li>
+        </ol>
+
+        <h3>Our team</h3>
+        <ul>
+          <li>Member 1 (you): Accounts</li>
+          <li>Aman: Groups</li>
+          <li>Aryan: Expenses</li>
+          <li>Aayushi: Settlement</li>
+        </ul>
+
+        <h3>Key terms</h3>
+        <dl>
+          <dt>Group</dt>
+          <dd>People who share expenses.</dd>
+          <dt>Balance</dt>
+          <dd>The amount a member owes or should receive.</dd>
+        </dl>
+      </article>
+
+      <aside>
+        <h3>Useful link</h3>
+        <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">HTML reference (MDN)</a>
+      </aside>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <table border="1" cellpadding="8">
+        <thead>
+          <tr>
+            <th>Qualification</th>
+            <th>Institution</th>
+            <th>Passing Year</th>
+            <th>Percentage/CGPA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>SSC (10th)</td><td>Your School</td><td>Year</td><td>%</td></tr>
+          <tr><td>HSC (12th)</td><td>Your School</td><td>Year</td><td>%</td></tr>
+          <tr><td>Degree (pursuing)</td><td>Your College</td><td>Year</td><td>CGPA</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5, CSS, JavaScript</li>
+        <li>PHP, MySQL, Git</li>
+      </ul>
+
+      <h3>Audio</h3>
+      <audio controls>
+        <source src="intro.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+
+      <h3>Video</h3>
+      <video controls width="360">
+        <source src="demo.mp4" type="video/mp4">
+        Your browser does not support video.
+      </video>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <form>
+        <p>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" minlength="3" required>
+        </p>
+        <p>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+          <label for="mobile">Mobile Number</label>
+          <input type="tel" id="mobile" name="mobile" pattern="[6-9][0-9]{9}" maxlength="10" title="Enter a 10-digit mobile number" required>
+        </p>
+        <p>
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="dob" max="2027-01-01" required>
+        </p>
+        <p>
+          Gender:
+          <input type="radio" id="male" name="gender" value="male" required>
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+          <input type="radio" id="other" name="gender" value="other">
+          <label for="other">Other</label>
+        </p>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </form>
+      <p><a href="#home">Back to top</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2027 SplitMate Team</p>
+  </footer>
+
+</body>
+</html>
